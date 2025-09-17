@@ -10,6 +10,7 @@
     "outDir": "../../dist/types/client",
 
     // React
+    "allowJs":true,
     "jsx": "react-jsx",
 
     "tsBuildInfoFile": "../../dist/client/tsconfig.tsbuildinfo"
